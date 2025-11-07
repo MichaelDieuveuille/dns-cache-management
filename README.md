@@ -26,11 +26,14 @@
 
 <h2>Actions and Observations</h2>
 
-<p><img src="https://i.imgur.com/DJmEXEB.png" width="80%" alt="Display DNS Cache"/></p>
+<img width="2559" height="1264" alt="Screenshot 2025-11-07 114103" src="https://github.com/user-attachments/assets/3e625675-564a-442c-9a05-245b03e72233" />
+
 <p>Client displayed old cached entries before flush.</p>
 
-<p><img src="https://i.imgur.com/DJmEXEB.png" width="80%" alt="Flush DNS"/></p>
+<img width="2556" height="1266" alt="Screenshot 2025-11-07 114718" src="https://github.com/user-attachments/assets/5d06bc91-dc2b-40c4-a97a-9b8a659b0332" />
+
 <p><code>ipconfig /flushdns</code> successfully cleared local DNS cache.</p>
 
-<p><img src="https://i.imgur.com/DJmEXEB.png" width="80%" alt="DNS Cache Cleared"/></p>
+<img width="2559" height="1189" alt="Screenshot 2025-11-07 114736" src="https://github.com/user-attachments/assets/6d13b467-a0a1-4aad-87d6-4e31661f3e6b" />
+
 <p>Subsequent lookups reflected updated DNS records from the server.</p>
